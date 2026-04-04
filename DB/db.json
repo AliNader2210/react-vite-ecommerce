@@ -1,0 +1,171 @@
+{
+  "items": [
+    {
+      "name": "Small Burger",
+      "price": 50,
+      "categoryId": 1,
+      "count": 0,
+      "isAdded": false,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Medium Burger",
+      "count": 0,
+      "price": 100,
+      "isAdded": false,
+      "categoryId": 1
+    },
+    {
+      "id": "3",
+      "name": "Large Burger",
+      "count": 0,
+      "price": 150,
+      "isAdded": false,
+      "categoryId": 1
+    },
+    {
+      "id": "4",
+      "name": "Small Fries",
+      "count": 0,
+      "price": 20,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "5",
+      "name": "Medium Fries",
+      "count": 0,
+      "price": 50,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "6",
+      "name": "Large Fries",
+      "count": 0,
+      "price": 70,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "7",
+      "name": "Coke",
+      "count": 0,
+      "price": 20,
+      "isAdded": false,
+      "categoryId": 3
+    },
+    {
+      "id": "8",
+      "name": "Fanta",
+      "count": 0,
+      "price": 20,
+      "isAdded": false,
+      "categoryId": 3
+    },
+    {
+      "id": "9",
+      "name": "Water",
+      "count": 0,
+      "price": 15,
+      "isAdded": false,
+      "categoryId": 3
+    },
+    {
+      "id": "10",
+      "name": "Chicken Burger",
+      "count": 0,
+      "price": 120,
+      "isAdded": false,
+      "categoryId": 1
+    },
+    {
+      "id": "11",
+      "name": "Double Cheeseburger",
+      "count": 0,
+      "price": 180,
+      "isAdded": false,
+      "categoryId": 1
+    },
+    {
+      "id": "12",
+      "name": "Veggie Burger",
+      "count": 0,
+      "price": 110,
+      "isAdded": false,
+      "categoryId": 1
+    },
+    {
+      "id": "13",
+      "name": "Cheese Fries",
+      "count": 0,
+      "price": 60,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "14",
+      "name": "Curly Fries",
+      "count": 0,
+      "price": 40,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "15",
+      "name": "Sweet Potato Fries",
+      "count": 0,
+      "price": 45,
+      "isAdded": false,
+      "categoryId": 2
+    },
+    {
+      "id": "16",
+      "name": "Sprite",
+      "count": 0,
+      "price": 20,
+      "isAdded": false,
+      "categoryId": 3
+    },
+    {
+      "id": "17",
+      "name": "Iced Tea",
+      "count": 0,
+      "price": 25,
+      "isAdded": false,
+      "categoryId": 3
+    },
+    {
+      "id": "18",
+      "name": "Chocolate Milkshake",
+      "count": 0,
+      "price": 45,
+      "isAdded": false,
+      "categoryId": 3
+    }
+  ],
+  "categories": [
+    {
+      "id": "0",
+      "name": "All",
+      "isSelected": false
+    },
+    {
+      "id": "1",
+      "name": "Burgers",
+      "isSelected": false
+    },
+    {
+      "id": "2",
+      "name": "Fries",
+      "isSelected": false
+    },
+    {
+      "id": "3",
+      "name": "Drinks",
+      "isSelected": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
